@@ -6,7 +6,7 @@ A lightweight Python CLI tool designed to quickly generate clean, Markdown-forma
 
 * **Interactive CLI:** Prompts for the modpack version and guides you through entering updated mods one by one.
 * **Auto-Formatting for Fabric:** Automatically detects the word `fabric` in version strings and wraps it with underscores (`_fabric_`) to prevent unintended Markdown italic formatting.
-* **Ready-to-Use Markdown:** Formats entries with bold mod names and trailing backslashes (`\`) for clean line breaks on platforms like CurseForge and GitHub.
+* **Ready-to-Use Markdown:** Formats entries with bold mod names and trailing backslashes (`\`) for clean line breaks on platforms like Modrinth, CurseForge and GitHub.
 * **Automatic Desktop Export:** Saves the generated output directly to your Desktop as `Modpack Editor.txt`.
 
 ## Prerequisites
